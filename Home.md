@@ -15,3 +15,6 @@ This utility is intended to help in search/grep for multiple content in multiple
 * Advanced configuration allows changing backcolour and displaying search execution times.
 * Customise the UI based on settings in the preferences file (if set)
 * No installer. Setup / installation not required.
+
+## Additional Links
+[Using Searcher](https://github.com/wizden/Searcher/wiki/Using-Searcher)
