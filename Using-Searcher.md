@@ -1,3 +1,5 @@
+[Home](https://github.com/wizden/Searcher/wiki)
+
 ## Usage
 ### Searching
 * On first run, the program asks if it should create a preferences file. This is an XML file is used to record the last 10 searches. The file also allows customisation of the user interface. It is saved in the same location as the executable.
@@ -13,3 +15,5 @@
 * Regular expressions (with multi-line) can be used for the text being searched.
 
 * To see the list of files that were searched in the current criteria, click the progress bar.
+
+[Home](https://github.com/wizden/Searcher/wiki)
